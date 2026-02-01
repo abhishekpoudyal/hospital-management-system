@@ -1,0 +1,146 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"NT00J6g4hB\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h1\\\"><b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; \ud83c\udfe5 Hospital OPD System</b></span>\",\"col\":12}},{\"id\":\"8fYSgk13XC\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hwG3txk75I\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Patient Desk</b></span>\",\"col\":12}},{\"id\":\"Pl4JIVTKt0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Patient \",\"col\":3}},{\"id\":\"m1yiWIQdrw\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Patient List\",\"col\":3}},{\"id\":\"sNZeJGYJ_N\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New OPD Visit\",\"col\":3}},{\"id\":\"JwTNlFQoEp\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OPD Visit History\",\"col\":3}},{\"id\":\"dSv-TIj8Lj\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"IJEG1epd8Q\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Doctor Desk</b></span>\",\"col\":12}},{\"id\":\"JfZKARVJ5Q\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Doctor\",\"col\":3}},{\"id\":\"L7FLrl42w5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Doctor List\",\"col\":3}},{\"id\":\"pewnwVug8E\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Afq79cYJHF\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reception &amp; Display</b></span>\",\"col\":12}},{\"id\":\"gju0bVI3dW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Reception Desk\",\"col\":3}},{\"id\":\"KtyMNrZDlj\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Display Board\",\"col\":3}},{\"id\":\"8udeuEqF1Z\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"N5FIvCanGh\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports &amp; Analytics</b></span>\",\"col\":12}},{\"id\":\"wWnLMED-D3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Daily OPD Count\",\"col\":3}},{\"id\":\"5RGSkhsA8L\",\"type\":\"spacer\",\"data\":{\"col\":12}}]",
+ "creation": "2026-01-31 15:23:06.229166",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "healthcare",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Hospital OPD System",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Patient",
+   "link_count": 0,
+   "link_to": "Patient",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Visit",
+   "link_count": 0,
+   "link_to": "OPD Visit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Queue",
+   "link_count": 0,
+   "link_to": "opd-desk",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Display",
+   "link_count": 0,
+   "link_to": "queue-display",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-01 13:06:38.745825",
+ "modified_by": "Administrator",
+ "module": "Hospital Management System",
+ "name": "Hospital OPD System",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "doc_view": "New",
+   "format": "Card",
+   "label": "New Patient ",
+   "link_to": "Patient",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "format": "Card",
+   "label": "Patient List",
+   "link_to": "Patient",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "New",
+   "format": "Card",
+   "label": "New OPD Visit",
+   "link_to": "OPD Visit",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Display Board",
+   "link_to": "queue-display",
+   "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "format": "Card",
+   "label": "OPD Visit History",
+   "link_to": "OPD Visit",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "New",
+   "format": "Card",
+   "label": "New Doctor",
+   "link_to": "Doctor",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "format": "Card",
+   "label": "Doctor List",
+   "link_to": "Doctor",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Reception Desk",
+   "link_to": "opd-desk",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Daily OPD Count",
+   "link_to": "Daily OPD Count",
+   "report_ref_doctype": "OPD Visit",
+   "type": "Report"
+  }
+ ],
+ "title": "Hospital OPD System"
+}

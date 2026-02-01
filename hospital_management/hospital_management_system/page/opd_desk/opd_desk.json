@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2026-01-29 17:02:28.444936",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-29 17:02:28.444936",
+ "modified_by": "Administrator",
+ "module": "Hospital Management System",
+ "name": "opd-desk",
+ "owner": "Administrator",
+ "page_name": "opd-desk",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 1,
+ "title": "OPD Desk"
+}
